@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Image Editor — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Image Editor (Demo)</h1>
+<p>Edit gambar langsung via ChatGPT</p>
+
+<input type="file" id="upload" accept="image/*">
+<br><br>
+
+<img id="preview" style="display:none; max-width:300px;">
+
+<br><br>
+
+<button onclick="openChatGPT()">Edit via ChatGPT</button>
+
+<div class="instruction">
+  <h3>📌 Cara Pakai:</h3>
+  <ol>
+    <li>Upload gambar di atas</li>
+    <li>Klik <b>Edit via ChatGPT</b></li>
+    <li>Upload ulang gambarnya di ChatGPT</li>
+    <li>Gunakan prompt di bawah</li>
+  </ol>
+
+<pre>
+Edit gambar ini:
+- Hapus background
+- Buat lebih realistis
+- Tingkatkan kualitas
+- Ganti warna sesuai kebutuhan
+</pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
